@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* GRID */
+  body {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    height: 100vh;
+  }
+  
+  /* HEADER */
+  header {
+    border: 2px solid black;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  /* MAIN */
+  main {
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  /* CAJAS */
+  .img {
+    width: 150px;
+    height: 150px;
+    border: 2px solid black;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* FOOTER */
+  footer {
+    border: 2px solid black;
+    padding: 20px;
+    text-align: center;
+  }
